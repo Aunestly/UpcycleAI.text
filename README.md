@@ -1,1 +1,17 @@
-# UpcycleAI.text
+## Project Title: UpcycleAI.text
+
+Project Overview: The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
+
+## Objective:
+The overall objective of UpcycleAI was for a team of multiple two students pairs were assigned with the task to create an app that addressed a critical environmental issue. The environmental issue that we wanted to address was pollution. Team NightOwls wanted to create an app that is to be a simple, fast, and inspiring tool that helps people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away reducing disposal rates by the ____________.
+
+## Goals:
+1. Build a working mobile app in MIT App Inventor that could successfully communicate with two different, powerful, third-party AI services (Google's Gemini and OpenAI's DALL-E).
+2. Build a list containing a dictionary with a role and a parts key, where parts itself was another list of dictionaries, each with its own text key. This specific data structure directly mirrors how developers interact with modern conversational AI APIs.
+3. Send a correctly formatted request to a sophisticated API and then receive and parse the AI's response (first with JSON, and then more robustly with text splitting | and -).
+4. Take users input of common waste product. products name is then sent to Gemini AI along with request mention above.
+5. Build a list containing a dictionary with a role and a parts key, where parts itself was another list of dictionaries, each with its own text key. This is a very specific data structure that directly mirrors how professional developers interact with modern conversational AI APIs.
+6. Troubleshoot to avoid hidden dependencies and managed state conflicts. From UpcycleAI I re-architected the app's entire workflow to decouple the AI calls for UpcycleAI.text . By moving the image generation to a separate, user-initiated button press "Generate Image", ensured each API call was a fresh, independent event. This is a fundamental concept in robust software design.
+7. Integrate app with both Google's Gemini API (for text generation) and OpenAI's DALL-E API (for image generation). Required the managment of two separate API keys, understanding two different potential error patterns, and using two different extensions in MIT App Inventor.
+8. Create a diagnostic tool (the TestButton) to isolate a single point of failure. Learn to systematically remove variables (like the image, the complex prompt, etc.) to pinpoint the exact source of an error.
+9. Add an AI-generated watercolor illustration to provide users with more than just text. Illustration was meant to add a "wow" factor and shift the user's perception of the waste item into something artistic and full of potentia
