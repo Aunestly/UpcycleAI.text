@@ -35,4 +35,7 @@ The overall objective of UpcycleAI was for a team of multiple two students pairs
 14. When the image upload and Base64 conversion proved unreliable with the available tools, the strategic decision was made to pivot the entire apps input format. This was a major refactor to ensure UpcycleAI could still operate accordingly.
 15. Upon test and troubleshooting we made the major strategic decision to refactor the entire app into the simpler, text-only UpcycleAI.text version to ensure it could still deliver the core value of the project.
 16. Discovered the Gemini extension couldn't handle text and image generation requests simultaneously, re-architected the app to use two different AI services (Gemini for text, Dalle for images), triggered by separate user actions. Making the app more complex but infinitely more stable.
-17. Implemented and created the startAnalysis procedure to hold the main logic, so both the AnalyzeButton and RegenerateButton could share the same code after initial analysis. 
+17. Implemented and created the startAnalysis procedure to hold the main logic, so both the AnalyzeButton and RegenerateButton could share the same code after initial analysis.
+
+    ## Results
+    
