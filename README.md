@@ -1,9 +1,10 @@
 ## Project Title: UpcycleAI.text
 
-Project Overview: The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
+## Project Overview:
+The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
 
 ## Objective:
-The overall objective of UpcycleAI was for a team of multiple two students pairs were assigned with the task to create an app that addressed a critical environmental issue. The environmental issue that we wanted to address was pollution. Team NightOwls wanted to create an app that is to be a simple, fast, and inspiring tool that helps people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away reducing disposal rates by the ____________.
+The overall objective of UpcycleAI was for a team of two students were assigned  to create an app that addressed a critical environmental issue. The environmental issue that we wanted to address was pollution. Team NightOwls created an app that was simple, fast, and inspiring tool that helps people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away reducing. Let's imagine the app becomes moderately successful earning 100,000 active users. If each user is inspired to upcycle one plastic bottle and one cardboard box per month, that would be 200,000 items diverted from the waste stream monthly. In a years time, scaled across the user base would result in 2.4 million items kept out of landfills. 
 
 ## Goals:
 1. Build a working mobile app in MIT App Inventor that could successfully communicate with two different, powerful, third-party AI services (Google's Gemini and OpenAI's DALL-E).
@@ -27,15 +28,56 @@ The overall objective of UpcycleAI was for a team of multiple two students pairs
 6. On the results screen, used Labels to display the AI's response because this is information the user should read, not edit.
 7. Grouped the final action buttons (Restart, Regenerate, Generate Illustration) inside a HorizontalArrangement at the bottom of screen and made Screen1.Scrollable.
 8. Imported and used specialized tools: Notifier, Gemini, and OpenAI. The Notifier handles all pop-up dialogs. The Gemini1 and OpenAI1 extensions is intended to handle all the complex background communication with the AI servers. 
-9. Started by building  treating the showWelcomeLayout and showResultsLayout procedures. This is a crucial methodology for apps with multiple "screens." Instead of duplicating code to hide and show layouts in many different places, we created a single, reliable procedure for each state.
-10. Defined all necessary global variables at the top (API_KEY, currentItemName, etc.). This practice of declaring major variables upfront is fundamental for keeping track of the app's data.
+9. The next portion involved building showWelcomeLayout and showResultsLayout procedures for multiple screens. Instead of duplicating code to hide and show layouts in many different places, we created a single, reliable procedure for each state.
+10. Defined all necessary global variables at the top (API_KEY, currentItemName, DALLE_API_KEY) for keeping track of the app's data.
 11. Used the when Screen1.Initialize block to set the app's starting state by calling showWelcomeLayout, ensuring the user always starts in the correct place.
-12. Started with the first user action, when AnalyzeButton.Click. to create a logical chain. The button click would call the startAnalysis procedure, which would call the AI. The AI response would trigger the RespondedToGemini event, which would then call the displayIdeas procedure to structure an event-driven program.
-13. When the main app flow failed, we built a completely separate, minimal test case, "Test Button". The goal was to remove all complexity and test only one thing: the connection to the AI. 
+12. Built the blocks for the first user action, when AnalyzeButton.Click. to create a logical chain. The button click calls the startAnalysis procedure, which calls the AI. The AI responsen triggers the RespondedToGemini event, which then calls the displayIdeas procedure to structure an event-driven program.
+13. When the main app flow failed, we built a completely separate, minimal test case, "Test Button". The goal was to remove all complexity and test the connection to the AI. 
 14. When the image upload and Base64 conversion proved unreliable with the available tools, the strategic decision was made to pivot the entire apps input format. This was a major refactor to ensure UpcycleAI could still operate accordingly.
 15. Upon test and troubleshooting we made the major strategic decision to refactor the entire app into the simpler, text-only UpcycleAI.text version to ensure it could still deliver the core value of the project.
 16. Discovered the Gemini extension couldn't handle text and image generation requests simultaneously, re-architected the app to use two different AI services (Gemini for text, Dalle for images), triggered by separate user actions. Making the app more complex but infinitely more stable.
 17. Implemented and created the startAnalysis procedure to hold the main logic, so both the AnalyzeButton and RegenerateButton could share the same code after initial analysis.
 
     ## Results
-    
+1. The app acts as a tool to fundamentally change how a user perceives "waste." An empty glass jar is no longer just trash; it's a potential candle holder, a terrarium, or a spice container. This new perspective can lead to more conscious consumption habits in all areas of their life.
+
+2. The final architecture was achieved through extensive troubleshooting and debugging. we discovered separates prompts were required for the text-generation AI call and for the image-generation AI call
+
+3. The app successfully uses two different major AI services: Google's Gemini for generating text-based ideas and OpenAI's DALL-E for creating custom, artistic images.
+
+4. Initially the goal was to generate three ideas, A key result of testing was the decision to request only ONE upcycling idea. This proved to be more reliable and ensured the AI could consistently provide a high-quality result in the exact format we rquested (Title|Materials|Description).
+
+5. The app's first output is a single, detailed upcycling idea generated by Gemini, engineered to have the AI return the data in a specific format using separators | and ~. This give the results cleanly for the user with labels like "Materials:" and "Description:" and proper line breaks. The final description is also formatted as a numbered list based on "#" separators in the AI's response.
+
+6. Improved code structure for stability and reuse by creating the startAnalysis procedure to hold the main logic. Now both the AnalyzeButton and RegenerateButton could call the same code without duplication.
+
+7. The final design includes a clean interface that separates the delivery of text ideas from the generation of the image, giving the user control over the process with a purple "Generate Illustration" button, as well as "Restart" and "Regenerate" options.
+
+8. The second output is a unique digital art image file generated by DALL-E. The prompt is specifically engineered to request an image in a "watercolor style," giving the app a consistent and creative aesthetic that is inspired by the upcycling idea.
+
+9. The app helps reduce the demand for new consumer goods, thereby reducing the "pre-pollution" associated with manufacturing and transportation.
+
+10. Dynamically leverages the vast knowledge and creative "reasoning" capabilities of the powerful Large Language Model (LLM) it's connected to (Google's Gemini).
+
+11. Forcing the AI to access its knowledge of inputed item through the "lens" of creative upcycling, UpcycleAI.text can now actively search for connections between a unique item like a motherboard's properties and the concepts of art, decoration, and utility.
+
+12.  UpcycleAI.text acts as a universal "creativity engine," capable of providing interesting ideas for virtually any object by relying on the AI's massive database of knowledge and ability to make creative connections based on our specific instructions.
+
+## Key Findings:
+1. The first major finding was that we had to adapt our concepts event path rather than copy code. By beginning with a blueprint from a working web application (.html, .tsx files), we initially intended on re-implementing the logic in MIT App Inventor.
+   -- However, we quickly found that a direcrt translation was impossible. The methodology for handling file uploads, API requests, and even user interface flow was fundamentally          different in a block-based mobile environment compared to a web development environment.
+   
+2. The longest and most frustrating challenge was the "infinite loading screen." A lot of time  was spent reviewing blocks, but the problem was discovered to be external.
+   -- Apps that rely on external services, most likely points of failure are often in the setup and permissions, not always the app's internal logic. Our key finding was that a            methodical checklist for the service provider's website (checking that the API is enabled, that Billing is active, and that the API Key is correct and unrestricted) is a critical       first step in debugging.
+
+3. Simplicity and Strictness in AI Prompts Yields Higher Reliability. Treating the AI like a creative partner with a conversational prompt led to failure. The AI would ignore our formatting rules and caused the app to crash.
+   -- If structured data is needed from an AI, a forceful, direct, and simple prompt is more effective than a complex one. Switching from a json structure to Separators was more           effective. Also reducing the request from three ideas to one idea significantly increased the reliability of the AI's formatting. The lesson was to ask for the minimum required data    in the strictest possible format.
+   
+4. The Extension Limitation was perhaps the most important discovery. After fixing the connection and the prompt, we hit a final wall with the "Multi-modal output is not supported" error.
+    -- Third-party extensions can have deep, hidden limitations. Testing proved that the specific Gemini extension used could not handle a text-generation request followed by an           image-generation request. Even when triggered by separate buttons, It had an internal "state" that got confused. The finding was that the only way to solve this was to                  architecturally decouple the tasks by using two completely separate, specialized tools: Gemini for text and OpenAI/DALL-E for images.
+   
+5. Isolated Testing is the Most Powerful Debugging Tool. When faced with the "infinite loading" progress wheel, the problem couldn't be solved by fixing the main code, or designer components.
+   --The only was by creating a minimal, isolated test environment (first the TestButton, then the FinalCameraTest App project). This removeed all suspicion and complexity, by testing only one thing at a time we proved that the blocks were correct and that the failure was external, which eventually led us to a solution.
+   
+6.  The API's Rigid Data Structure was discovered. Sending data to the Gemini API was not as simple as just providing the text and the image. A series of very specific errors key and parts errors led to this discovery. Error messages like "Each item in its contents must be a dictionary..." and "Each part must contain a ‘text’ key" were not just failures; they were the AI's way of giving us a precise blueprint.
+    -- We found that the API required a deeply nested and rigid structure: A list containing a dictionary (for the conversational role), which contained a parts key, whose value was       another list of dictionaries, where every single one of those final dictionaries had to use a text key. This finding taught us that modern APIs can be extremely specific, and the       debugging process involves building the data structure to match its exact demands.
