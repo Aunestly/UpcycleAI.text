@@ -65,10 +65,10 @@ The overall objective of UpcycleAI was for a team of two students were assigned 
 
 ## Key Findings:
 1. The first major finding was that we had to adapt our concepts event path rather than copy code. By beginning with a blueprint from a working web application (.html, .tsx files), we initially intended on re-implementing the logic in MIT App Inventor.
-   -- However, we quickly found that a direcrt translation was impossible. The methodology for handling file uploads, API requests, and even user interface flow was fundamentally          different in a block-based mobile environment compared to a web development environment.
+   - However, we quickly found that a direcrt translation was impossible. The methodology for handling file uploads, API requests, and even user interface flow was fundamentally          different in a block-based mobile environment compared to a web development environment.
    
 2. The longest and most frustrating challenge was the "infinite loading screen." A lot of time  was spent reviewing blocks, but the problem was discovered to be external.
-   -- Apps that rely on external services, most likely points of failure are often in the setup and permissions, not always the app's internal logic. Our key finding was that a            methodical checklist for the service provider's website (checking that the API is enabled, that Billing is active, and that the API Key is correct and unrestricted) is a critical       first step in debugging.
+   - * Apps that rely on external services, most likely points of failure are often in the setup and permissions, not always the app's internal logic. Our key finding was that a            methodical checklist for the service provider's website (checking that the API is enabled, that Billing is active, and that the API Key is correct and unrestricted) is a critical       first step in debugging.*
 
 3. Simplicity and Strictness in AI Prompts Yields Higher Reliability. Treating the AI like a creative partner with a conversational prompt led to failure. The AI would ignore our formatting rules and caused the app to crash.
    -- If structured data is needed from an AI, a forceful, direct, and simple prompt is more effective than a complex one. Switching from a json structure to Separators was more           effective. Also reducing the request from three ideas to one idea significantly increased the reliability of the AI's formatting. The lesson was to ask for the minimum required data    in the strictest possible format.
