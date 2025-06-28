@@ -8,7 +8,7 @@
 * Open AI DALL-E API
 
 ## Table of Contents:
--[Project Overview]
+-[Project Overview](https://github.com/Aunestly/UpcycleAI.text?tab=readme-ov-file#project-overview)
 -[Objective]
 -[Goals]
 -[Methodology]
