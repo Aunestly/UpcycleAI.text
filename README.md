@@ -10,7 +10,7 @@
 ## Table of Contents:
 - [Project Overview](https://github.com/Aunestly/UpcycleAI.text?tab=readme-ov-file#project-overview)
 - [Objective](https://github.com/Aunestly/UpcycleAI.text/tree/main?tab=readme-ov-file#objective)
-- [Goals]
+- [Goals](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#goals)
 - [Methodology]
 - [Results]
 - [Key Findings]
