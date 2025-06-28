@@ -13,7 +13,7 @@
 - [Goals](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#goals)
 - [Methodology](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#methodology-iterative-and-diagnostic-development)
 - [Results](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#results)
-- [Key Findings]
+- [Key Findings](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#key-findings)
 - [Visualizations]
 - [Future Work]
 - [Individual Contributions]
