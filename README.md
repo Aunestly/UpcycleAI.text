@@ -12,7 +12,7 @@
 - [Objective](https://github.com/Aunestly/UpcycleAI.text/tree/main?tab=readme-ov-file#objective)
 - [Goals](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#goals)
 - [Methodology](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#methodology-iterative-and-diagnostic-development)
-- [Results]
+- [Results](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#results)
 - [Key Findings]
 - [Visualizations]
 - [Future Work]
