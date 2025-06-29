@@ -101,10 +101,10 @@ The overall objective of UpcycleAI was for a team of two students were assigned 
     * _We found that the API required a deeply nested and rigid structure: A list containing a dictionary (for the conversational role), which contained a parts key, whose value was       another list of dictionaries, where every single one of those final dictionaries had to use a text key. This finding taught us that modern APIs can be extremely specific, and the       debugging process involves building the data structure to match its exact demands._
 ## Visualizations
 [<img src="/upcycleai_text/IMG_1645 (1).PNG" width="250" />]
-[<img src="/upcycleai_text/IMG_1644.PNG" width="250" />](/upcycleai_text/IMG_1644.PNG)
-[<img src="/upcycleai_text/IMG_1643.PNG" width="250" />](/upcycleai_text/IMG_1643.PNG)
-[<img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="250" />](/upcycleai_text/Screenshot 2025-06-29 014718.png)
-[<img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="250" />](/upcycleai_text/Screenshot 2025-06-29 014936.png)
-[<img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="250" />](/upcycleai_text/Screenshot 2025-06-29 015017.png)
+[<img src="/upcycleai_text/IMG_1644.PNG" width="250" />]
+[<img src="/upcycleai_text/IMG_1643.PNG" width="250" />]
+[<img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="250" />]
+[<img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="250" />]
+[<img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="250" />]
 
 
