@@ -106,8 +106,8 @@ Mobile App Version: upcycleAI.text V3<br><br>
 <img src="/upcycleai_text/IMG_1644.PNG" width="200" height="390"/>
 
 Mobile App Version: upcycleAI.text V2<br><br>
-<img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="250" height="390"/>
-<img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="250" height="390"/>
-<img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="250" height="390"/>
+<img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="200" height="390"/>
+<img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="200" height="390"/>
+<img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="200" height="390"/>
 
 
