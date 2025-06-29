@@ -14,7 +14,7 @@
 - [Methodology](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#methodology-iterative-and-diagnostic-development)
 - [Results](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#results)
 - [Key Findings](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#key-findings)
-- [Visualizations]
+- [Visualizations](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#visualizations)
 - [Future Work]
 - [Individual Contributions]
 
@@ -110,4 +110,17 @@ Mobile App Version: upcycleAI.text V2<br><br>
 <img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="200" height="390"/>
 <img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="200" height="390"/>
 
+## Future Work
+
+While the current text-based version of UpcycleAI is fully functional, it represents the foundational first step toward a more ambitious goal. The primary objective on the project roadmap is to complete the app's core vision: implementing multi-modal AI to allow users to upload a photo of their waste item for instant analysis and idea generation.
+<br><br>
+Beyond this feature, future development will focus on deepening the user's creative experience. We plan to introduce user-driven style themes, encouraging users to request ideas that align with a specific aesthetic like "modern" or "bohemian." This personalization will extend to the AI-generated artwork, with plans for advanced prompt engineering to create higher-resolution and more stylistically consistent illustrations.
+<br><br>
+Finally, the user interface itself will be refined. The current text description of the upcycling ideas will be re-architected into a clear, instructional step-by-step list, making the projects easier to understand and follow, truly closing the loop from creative idea to practical execution.
+
+## Individual Contribution
+Aunesty Moreland: Application Developer/Debugger and Systems Integrator
+
+
+   
 
