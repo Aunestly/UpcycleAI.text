@@ -100,4 +100,4 @@ The overall objective of UpcycleAI was for a team of two students were assigned 
 6.  The API's Rigid Data Structure was discovered. Sending data to the Gemini API was not as simple as just providing the text and the image. A series of very specific errors key and parts errors led to this discovery. Error messages like "Each item in its contents must be a dictionary..." and "Each part must contain a ‘text’ key" were not just failures; they were the AI's way of giving us a precise blueprint.
     * _We found that the API required a deeply nested and rigid structure: A list containing a dictionary (for the conversational role), which contained a parts key, whose value was       another list of dictionaries, where every single one of those final dictionaries had to use a text key. This finding taught us that modern APIs can be extremely specific, and the       debugging process involves building the data structure to match its exact demands._
 ## Visualizations
-![Welcome Screen for UpcycleAI.text](https://github.com/Aunestly/UpcycleAI.text/blob/main/IMG_1644.PNG){width=300 height=200}
+[<img src="IMG_1644.PNG" width="300" />](IMG_1644.PNG)
