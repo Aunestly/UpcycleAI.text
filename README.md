@@ -120,7 +120,7 @@ Finally, the user interface itself will be refined. The current text description
 
 ## Individual Contribution
 UpcycleAI/UpcycleAI.text: Aunesty Moreland: Application Developer/Debugger and Systems Integrator
-UpcycleAI: Ashley Green: Application Developer
+<br>UpcycleAI: Ashley Green: Application Developer
 
 
    
