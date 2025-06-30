@@ -1,4 +1,4 @@
-## AI & App Development
+## AI & Application Development | MIT App Inventor
 
 ## Project Title: UpcycleAI.text
 
