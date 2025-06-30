@@ -1,7 +1,11 @@
-
+## AI & App Development
 
 ## Project Title: UpcycleAI.text
 
+### Project Overview:
+The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. 
+
+<p>The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
 ## Core Technologies: 
 * MIT App Inventor
 * Google Gemini API
@@ -17,11 +21,6 @@
 - [Visualizations](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#visualizations)
 - [Future Work](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#future-work)
 - [Individual Contributions](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#individual-contributions)
-
-## Project Overview:
-The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. 
-
-<p>The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
 
 ## Objective:
 The AI & App Development Bootcamp Summer 2025 Hackathon's assignment was to create a mobile app in MIT App Inventor to address a critical environmental issue as part of a two-student team project. We agreed to focus on pollution, creating an app designed to be a simple, fast, and inspiring tool, UpcycleAI was intended to help people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away.
