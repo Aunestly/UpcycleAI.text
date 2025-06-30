@@ -115,7 +115,7 @@ The AI & App Development Bootcamp Summer 2025 Hackathon's assignment was to crea
 
 ## Future Work
 
-While the current text-based version of UpcycleAI is fully functional, it represents the foundational first step toward a more ambitious goal. The primary objective on the project roadmap is to complete the app's core vision: implementing multi-modal AI to allow users to upload a photo of their waste item for instant analysis and idea generation.
+While the current text-based version of UpcycleAI is not yet fully functional, it represents the foundational first step toward a more ambitious goal. The primary objective on the project roadmap is to complete the app's core vision: implementing multi-modal AI to allow users to upload a photo of their waste item for instant analysis and idea generation.
 <br><br>
 Beyond this feature, future development will focus on deepening the user's creative experience. We plan to introduce user-driven style themes, encouraging users to request ideas that align with a specific aesthetic like "modern" or "bohemian." This personalization will extend to the AI-generated artwork, with plans for advanced prompt engineering to create higher-resolution and more stylistically consistent illustrations.
 <br><br>
