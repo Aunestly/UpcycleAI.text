@@ -103,6 +103,7 @@ The AI & App Development Bootcamp Summer 2025 Hackathon's assignment was to crea
 6.  The API's Rigid Data Structure was discovered. Sending data to the Gemini API was not as simple as just providing the text and the image. A series of very specific errors key and parts errors led to this discovery. Error messages like "Each item in its contents must be a dictionary..." and "Each part must contain a ‘text’ key" were not just failures; they were the AI's way of giving us a precise blueprint.
     * _We found that the API required a deeply nested and rigid structure: A list containing a dictionary (for the conversational role), which contained a parts key, whose value was       another list of dictionaries, where every single one of those final dictionaries had to use a text key. This finding taught us that modern APIs can be extremely specific, and the       debugging process involves building the data structure to match its exact demands._
 ## Visualizations
+<center></center>
 <b>Mobile App Version: upcycleAI.text V3</b><br><br>
 <img src="/upcycleai_text/IMG_1645 (1).PNG" width="200" height="390" />
 <img src="/upcycleai_text/IMG_1643.PNG" width="200" height="390"/>
@@ -112,7 +113,7 @@ The AI & App Development Bootcamp Summer 2025 Hackathon's assignment was to crea
 <img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="200" height="390"/>
 <img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="200" height="390"/>
 <img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="200" height="390"/>
-
+</center>
 ## Future Work
 
 While the current text-based version of UpcycleAI is not yet fully functional, it represents the foundational first step toward a more ambitious goal. The primary objective on the project roadmap is to complete the app's core vision: implementing multi-modal AI to allow users to upload a photo of their waste item for instant analysis and idea generation.
