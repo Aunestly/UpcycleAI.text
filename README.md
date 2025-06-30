@@ -19,10 +19,14 @@
 - [Individual Contributions](https://github.com/Aunestly/UpcycleAI.text/blob/main/README.md#individual-contributions)
 
 ## Project Overview:
-The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
+The purpose of this project was to design and build a mobile application that encourages sustainability and creativity by leveraging generative AI. The app, UpcycleAI originally was meant for users to take a picture, undergo AI examination to output 10 creative upcycling projects based on uploaded common waste product. The prototype for UpcycleAI is currently under development, while UpcycleAI.text is in its final stages of development. 
+
+<p>The UpcycleAI.text app allows a user to input the name of a common waste item (e.g., "Plastic bottle," "cardboard box", etc) and receive three distinct, creative ideas for upcycling it, complete with a materials list, description, and a unique, AI-generated watercolor illustration for inspiration. This project was done with the assistance of Gemini Pro AI.
 
 ## Objective:
-The overall objective of UpcycleAI was for a team of two students were assigned  to create an app that addressed a critical environmental issue. The environmental issue that we wanted to address was pollution. Team NightOwls created an app that was simple, fast, and inspiring tool that helps people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away reducing. Let's imagine the app becomes moderately successful earning 100,000 active users. If each user is inspired to upcycle one plastic bottle and one cardboard box per month, that would be 200,000 items diverted from the waste stream monthly. In a years time, scaled across the user base would result in 2.4 million items kept out of landfills. 
+The AI & App Development Bootcamp Summer 2025 Hackathon's assignment was to create a mobile app in MIT App Inventor to address a critical environmental issue as part of a two-student team project. We agreed to focus on pollution, creating an app designed to be a simple, fast, and inspiring tool, UpcycleAI was intended to help people reduce waste by seeing the creative potential in everyday objects they might otherwise throw away.
+
+<p>To illustrate its potential impact, imagine the app becomes moderately successful with 100,000 active users. If each user is inspired to upcycle just one plastic bottle and one cardboard box per month, that would result in 200,000 items being diverted from the waste stream monthly. Scaled across the user base, this would result in 2.4 million items kept out of landfills each year.
 
 ## Goals:
 1. Build a working mobile app in MIT App Inventor that could successfully communicate with two different, powerful, third-party AI services (Google's Gemini and OpenAI's DALL-E).
@@ -100,12 +104,12 @@ The overall objective of UpcycleAI was for a team of two students were assigned 
 6.  The API's Rigid Data Structure was discovered. Sending data to the Gemini API was not as simple as just providing the text and the image. A series of very specific errors key and parts errors led to this discovery. Error messages like "Each item in its contents must be a dictionary..." and "Each part must contain a ‘text’ key" were not just failures; they were the AI's way of giving us a precise blueprint.
     * _We found that the API required a deeply nested and rigid structure: A list containing a dictionary (for the conversational role), which contained a parts key, whose value was       another list of dictionaries, where every single one of those final dictionaries had to use a text key. This finding taught us that modern APIs can be extremely specific, and the       debugging process involves building the data structure to match its exact demands._
 ## Visualizations
-Mobile App Version: upcycleAI.text V3<br><br>
+<b>Mobile App Version: upcycleAI.text V3<b><br><br>
 <img src="/upcycleai_text/IMG_1645 (1).PNG" width="200" height="390" />
 <img src="/upcycleai_text/IMG_1643.PNG" width="200" height="390"/>
 <img src="/upcycleai_text/IMG_1644.PNG" width="200" height="390"/>
-
-Mobile App Version: upcycleAI.text V2<br><br>
+<br>
+<b>Mobile App Version: upcycleAI.text V2</b><br><br>
 <img src="/upcycleai_text/Screenshot 2025-06-29 014718.png" width="200" height="390"/>
 <img src="/upcycleai_text/Screenshot 2025-06-29 014936.png" width="200" height="390"/>
 <img src="/upcycleai_text/Screenshot 2025-06-29 015017.png" width="200" height="390"/>
@@ -119,8 +123,9 @@ Beyond this feature, future development will focus on deepening the user's creat
 Finally, the user interface itself will be refined. The current text description of the upcycling ideas will be re-architected into a clear, instructional step-by-step list, making the projects easier to understand and follow, truly closing the loop from creative idea to practical execution.
 
 ## Individual Contribution
-UpcycleAI/UpcycleAI.text: Aunesty Moreland: Application Developer/Debugger and Systems Integrator
-<br>UpcycleAI: Ashley Green: Application Developer
+<b>UpcycleAI/UpcycleAI.text:</b> Aunesty Moreland: Application Developer/Debugger and Systems Integrator
+<br>
+<b>UpcycleAI:</b> Ashley Green: Application Developer
 
 
    
