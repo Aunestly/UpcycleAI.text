@@ -119,7 +119,8 @@ Beyond this feature, future development will focus on deepening the user's creat
 Finally, the user interface itself will be refined. The current text description of the upcycling ideas will be re-architected into a clear, instructional step-by-step list, making the projects easier to understand and follow, truly closing the loop from creative idea to practical execution.
 
 ## Individual Contribution
-Aunesty Moreland: Application Developer/Debugger and Systems Integrator
+UpcycleAI/UpcycleAI.text: Aunesty Moreland: Application Developer/Debugger and Systems Integrator
+UpcycleAI: Ashley Green: Application Developer
 
 
    
